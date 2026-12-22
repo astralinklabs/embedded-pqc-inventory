@@ -1,0 +1,8 @@
+id,algorithm,type,public_key,signature,standard
+ecdsa_p256,ECDSA P-256,classical,64,64,FIPS 186-5
+rsa_3072,RSA-3072,classical,384,384,FIPS 186-5
+lms_h10,"LMS (SHA-256/192, W8, H10)",hash,48,900,SP 800-208 and RFC 9858
+ml_dsa_44,ML-DSA-44,lattice,1312,2420,FIPS 204
+ml_dsa_65,ML-DSA-65,lattice,1952,3309,FIPS 204
+ml_dsa_87,ML-DSA-87,lattice,2592,4627,FIPS 204
+slh_dsa_128s,SLH-DSA-128s,hash,32,7856,FIPS 205

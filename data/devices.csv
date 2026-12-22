@@ -1,0 +1,4 @@
+id,name,service_years,detail,uses
+sensor,LoRaWAN farm sensor,10,"Sends soil moisture readings by radio. The chip’s ROM verifies the boot signature, and a bootloader verifies the signature of each update.",immutable_boot|updatable_boot|mac|encryption
+lock,Bluetooth lock,10,Pairs with the phone once and stores the key for years.,stored_key|immutable_boot|encryption
+recorder,Portable medical recorder,8,Uses TLS to send health data that must stay secret for twenty years.,long_lived_data_key|immutable_boot|certificates
